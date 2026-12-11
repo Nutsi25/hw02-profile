@@ -13,7 +13,7 @@ let isLearningJS = true;
 lecturesDone = lecturesDone + 1;
 
 // ბარათი template literal-ებით
-console.log(`=== პროფილის ბარათი ===`);
+console.log(`*** პროფილის ბარათი ***`);
 console.log(`სახელი: ${name}`);
 console.log(`ქალაქი: ${city}`);
 console.log(`ასაკი: ${age}`);
